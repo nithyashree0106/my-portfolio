@@ -1,0 +1,134 @@
+{
+  "name": "Nithya Shree M",
+  "location": "Bengaluru, Karnataka, India",
+  "email": "nithyamallesh1122@gmail.com",
+  "links": {
+    "github": "https://github.com/nithyashree2006",
+    "linkedin": "https://www.linkedin.com/in/nithya-shree-236b69350/",
+    "projectGithub": "",
+    "projectDemo": ""
+  },
+  "about": "I'm Nithya Shree M, a motivated and enthusiastic BCA student at NMKRV College with a strong interest in Full-Stack Web Development. I enjoy creating responsive websites and exploring modern technologies. I'm continuously improving my technical skills and always looking for opportunities where I can learn, contribute and grow as a software professional.",
+  "education": [
+    [
+      "BCA",
+      "NMKRV College",
+      "Expected 2027",
+      "CGPA: 7.5"
+    ],
+    [
+      "PUC",
+      "Jyothi Kendriya Vidyalaya",
+      "",
+      ""
+    ],
+    [
+      "SSLC",
+      "VVMVP School",
+      "",
+      ""
+    ]
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript (Basics)",
+    "PHP",
+    "MySQL",
+    "C++",
+    "Data Structures",
+    "MS Word",
+    "MS Excel",
+    "PowerPoint"
+  ],
+  "learning": [
+    "MongoDB",
+    "React.js",
+    "Cloud Computing"
+  ],
+  "projects": [
+    {
+      "short": "BCA Hub",
+      "type": "Web portal",
+      "title": "BCA Hub – Student Resource Portal",
+      "github": "",
+      "demo": "",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+      ],
+      "points": [
+        "Developed a responsive web portal for BCA students to access notes, question banks and study materials.",
+        "Integrated a MySQL database for efficient academic resource management."
+      ]
+    },
+    {
+      "short": "Paw Pantry",
+      "type": "Shopping website",
+      "title": "Paw Pantry – Pet Care & Shopping Website",
+      "github": "",
+      "demo": "",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      "points": [
+        "Online pet care and shopping platform where pet owners can buy food, medicines and supplements.",
+        "Features include pet categories, product search and filters, shopping cart, pet pharmacy, prescription upload and online vet consultation."
+      ]
+    },
+    {
+      "short": "Adavi",
+      "type": "Managed farmland website",
+      "title": "Adavi – Farming Land",
+      "github": "",
+      "demo": "",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Tailwind CSS",
+        "Vercel"
+      ],
+      "points": [
+        "Managed farmland website that showcases agricultural land and farming opportunities, and helps visitors explore farmland ownership.",
+        "Includes project, location and farming information, an image gallery, an enquiry section and contact details, with a responsive design."
+      ]
+    }
+  ],
+  "certs": [
+    "Web Development",
+    "Basic Ethical Hacking",
+    "Basic AWS Cloud"
+  ],
+  "leadership": [
+    "NSS Volunteer Leader",
+    "Led and participated in community service initiatives, awareness campaigns, volunteer coordination and social outreach activities."
+  ],
+  "strengths": [
+    "Teamwork",
+    "Communication",
+    "Leadership",
+    "Quick Learner",
+    "Adaptability",
+    "Time Management"
+  ],
+  "languages": [
+    "English",
+    "Kannada",
+    "Hindi"
+  ],
+  "hobbies": [
+    "Dancing",
+    "Reading",
+    "Listening to Music"
+  ]
+}
